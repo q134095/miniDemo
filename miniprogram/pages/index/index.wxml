@@ -1,0 +1,4 @@
+<!--index.wxml-->
+<view class="container">
+  <text class="hello-text">hello word</text>
+</view>
